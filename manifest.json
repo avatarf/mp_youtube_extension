@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Watch Later Hover Restore",
+  "version": "0.1.0",
+  "description": "Restores the Watch Later hover button on YouTube video thumbnails.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "page-bridge.js"
+      ],
+      "matches": [
+        "https://www.youtube.com/*"
+      ]
+    }
+  ]
+}
